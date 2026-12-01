@@ -3,12 +3,12 @@
     <channel>
         <title>Tideline</title>
         <item>
-            <title>1.6.0</title>
-            <pubDate>Mon, 23 Nov 2026 17:36:25 +0100</pubDate>
-            <sparkle:version>1.6.0</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <title>2.0.0</title>
+            <pubDate>Tue, 01 Dec 2026 08:26:22 +0100</pubDate>
+            <sparkle:version>2.0.0</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kevinthenerd/public-release/releases/download/downloads/Tideline-1.6.0.dmg" length="4783739" type="application/octet-stream" sparkle:edSignature="aYS5MWW0W8RQt09/pyOV83lJ94oROdyIQM1fdi8s5BhsBJwjCTfjxPhvt6oSc9pr8lpCtgglaVtk3Dv6+QVCCg=="/>
+            <enclosure url="https://github.com/kevinthenerd/public-release/releases/download/downloads/Tideline-2.0.0.dmg" length="4876756" type="application/octet-stream" sparkle:edSignature="DNMhwXPjR0Do8F+hgoYZZ86hXPZ4qdLalz3/A81N+QRk96YYGvSVwFMxxWh++mQLy0Yv+UNLoOWVGbED1PkiCg=="/>
         </item>
     </channel>
 </rss>
