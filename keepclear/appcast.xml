@@ -3,12 +3,12 @@
     <channel>
         <title>Keep Clear</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Mon, 07 Dec 2026 11:45:17 +0100</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.2</title>
+            <pubDate>Mon, 07 Dec 2026 13:26:17 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kevinthenerd/public-release/releases/download/downloads/KeepClear-1.0.1.dmg" length="6072166" type="application/octet-stream" sparkle:edSignature="BukNEjg5RGb/BcORkVaY1gT1Zvd/G4G3VeDsjxv4Y5metQwwPkJrFCCsgIAYBEmfj7xcr69cJPU5gpEpRj39AA=="/>
+            <enclosure url="https://github.com/kevinthenerd/public-release/releases/download/downloads/KeepClear-1.0.2.dmg" length="6373164" type="application/octet-stream" sparkle:edSignature="BIRQsKB90c/4fZOk6h2ZUVokShq0e2IgG9+fwaida4lpKMqYdpGzcAPvKcYzF9DPf+pa/kn4ShIRZnK1dAKdBQ=="/>
         </item>
     </channel>
 </rss>
